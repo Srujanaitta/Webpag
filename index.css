@@ -1,0 +1,45 @@
+*{
+    font-family: sans-serif;
+}
+.nav-item .nav-link{
+    font-weight: 600;
+    font-size: 18px;
+}
+.fa-bars{
+    color: white;
+    font-size: 35px;
+}
+#home{
+    background-image: url('https://static.vecteezy.com/system/resources/thumbnails/075/625/258/small/fresh-fruits-and-vegetables-arranged-in-a-circle-on-a-white-background-photo.jpg');
+    height:100vh;
+    width:100vw;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.homeheading{
+    color: red;
+    font-size: 3rem;
+    text-shadow: 2px 3px 4px grey;
+}
+#about{
+    width: 100vw;
+}
+.d.block{
+    aspect-ratio: 3/3;
+}
+.card img{
+    aspect-ratio: 3/3;
+}
+.input-group-text{
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 15px;
+}
+#footer{
+    background-color:#dc3545;
+}
+#footer h4,p a{
+    color:white;
+}

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWBuB632p-BzikvlVaPUTEubUuieUuoFM2TQ&">
+    <link rel="stylesheet" href="index.css">
+    <script src="https://kit.fontawesome.com/b4e5678645.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-danger fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWBuB632p-BzikvlVaPUTEubUuieUuoFM2TQ&s" alt="" width="40px"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home" style="color: white;">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about" style="color: white;">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#product" style="color: white;">Products</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: white;">Payment</a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li>
+                                <a class="dropdown-item" href="#payment">UPI</a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="#payment">Credit/Debit</a>
+                            </li>
+
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="#payment">COD</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" tabindex="-1" aria-disabled="true" style="color: white;">Contact</a>
+                    </li>
+
+                </ul>
+
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" style="margin-top: 4%;">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mt-5">
+                    <h1 class="homeheading">Shop Zone</h1>
+                    <button class="btn btn-success">Shop more<i class=""></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h1 class="text-center mt-5 md-5 bg-success pt-2 pb-2" style="color: white;">About</h1>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6">
+                    <h1 class="text-center mt-5 mb-5 pb-2">Organic Content</h1>
+                    <p class="pt-5  mb-3">Visit my store for fresh vegetables and fruits 100% organic<br />whole sale rate on all the items <br /></p>
+                    <button class="btn btn-success ml-4">View More</button>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQciuU_jGhnUEasGmHY3S03Kt_fAYIfhA1scw&s" class="d-block w-100" alt="...">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="product">
+        <h1 class="text-center mt-5 mb-5 bg-success pt-2 pb-2" style="color:white;">Products</h1>
+        <div class="container">
+            <div class="row">
+
+                <div class="col-12  col-sm-6 col-lg-3 col-xl-3 mb-2">
+                    <div class="card text-center p-4">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCh6DmrgLL73qrQBBkOYcumvuic0tj9GxuWg&s">
+                        <h3>Mango</h3>
+                        <h4>₹50</h4>
+                        <button class="btn btn-danger">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="col-12  col-sm-6 col-lg-3 col-xl-3 mb-2">
+                    <div class="card text-center p-4">
+                        <img src="https://png.pngtree.com/png-clipart/20231016/original/pngtree-fresh-fruit-apple-png-image_13318561.png">
+                        <h3>Apple</h3>
+                        <h4>₹30</h4>
+                        <button class="btn btn-danger">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="col-12  col-sm-6 col-lg-3 col-xl-3 mb-2">
+                    <div class="card text-center p-4">
+                        <img src="https://png.pngtree.com/png-vector/20240626/ourmid/pngtree-red-grapes-with-green-leaves-png-image_12892545.png">
+                        <h3>Grapes</h3>
+                        <h4>₹32</h4>
+                        <button class="btn btn-danger">Add To Cart</button>
+                    </div>
+                </div>
+
+                <div class="col-12  col-sm-6 col-lg-3 col-xl-3 mb-2">
+                    <div class="card text-center p-4">
+                        <img src="data:image/jpeg;base64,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">
+                        <h3>Strawberry</h3>
+                        <h4>₹20</h4>
+                        <button class="btn btn-danger">Add To Cart</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="payment">
+        <h1 class="text-center mt-5 mb-5 bg-success pb-2 pb-2" style="color: white;">Payment</h1>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-7 order-2 order-md-1">
+                    <form>
+                        <div class="input-group mb-3">
+                            <span class="input-group-text" id="basic-addon1">Card Number</span>
+                            <input type="text" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="basic-addon1">
+                        </div>
+                        <div class="input-group mb-3">
+                            <span class="input-group-text" id="basic-addon1">CVV</span>
+                            <input type="text" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="basic-addon1">
+                        </div>
+                        <div class="input-group mb-3">
+                            <span class="input-group-text" id="basic-addon1">Expiry Date</span>
+                            <input type="text" class="form-control" placeholder="Username" aria-label="Username" aria-describedby="basic-addon1">
+                        </div>
+                        <button class="btn btn-success">Pay Now</button>
+                    </form>
+                </div>
+                <div class="col-12 col-md-5 order-1 order-md-2">
+                    <img src="https://www.shutterstock.com/image-vector/special-offer-discounts-50-percent-600nw-2417948727.jpg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h1 class="text-center md-5 md-5 bg-success pt-2 pb-2" style="color:white;">Contact</h1>
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3825.1388987357736!2d80.68449667418953!3d16.519083927239933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a35e5b3523b2a0b%3A0x2fcb544e45b61bd5!2sHaritharamam%20Apartment!5e0!3m2!1sen!2sin!4v1769083305962!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="footer" class="mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-6 col-md-3 text-center">
+                    <h4>Link</h4>
+                    <p>Home</p>
+                    <p>References</p>
+                    <p>Examples</p>
+                </div>
+                <div class="col-12 col-sm-6 col-md-3 text-center">
+                    <h4>Link</h4>
+                    <p>Home</p>
+                    <p>References</p>
+                    <p>Examples</p>
+                </div>
+            </div>
+            <div class="row text-center mt-3">
+                <h5>&copy; All rights reserved to Srujana</h5>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+</body>
+</html>
